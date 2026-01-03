@@ -1,0 +1,30 @@
+[tool.poetry]
+name = "badminton-alert-bot"
+version = "0.1.0"
+description = "Alert bot for City of Coquitlam badminton drop-in availability"
+authors = ["Josh Chung jiunchung2002@gmail.com"]
+readme = "README.md"
+packages = [{ include = "bot" }]
+
+[tool.poetry.dependencies]
+python = "^3.14"
+playwright = "^1.42.0"
+requests = "^2.32.3"
+python-dotenv = "^1.0.1"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.9.0"
+black = "^24.10.0"
+
+[tool.black]
+line-length = 88
+target-version = ["py314"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+select = ["E", "F", "I"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

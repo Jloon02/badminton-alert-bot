@@ -1,0 +1,51 @@
+{
+  "Pinetree Badminton": false,
+  "Centennial Badminton": false,
+  "Maillardville Badminton": false,
+  "Summit Badminton": false,
+  "Smiling Creek Badminton": false,
+  "Pinetree Badminton | Sat, Jan 3rd, 2026 | 11:45 am - 01:45 pm\nPinetree Community Centre - Pinetree Gymnasium 1\n$0.00 - $6.67": {
+    "available": false,
+    "spots_left": 0
+  },
+  "Pinetree Badminton | Sat, Jan 3rd, 2026 | 02:15 pm - 04:15 pm\nPinetree Community Centre - Pinetree Gymnasium 1\n$0.00 - $6.67": {
+    "available": true,
+    "spots_left": 2
+  },
+  "Centennial Badminton | Sat, Jan 3rd, 2026 | 02:45 pm - 04:45 pm\nCentennial Activity Centre - Centennial Activity Centre Blue Gymnasium\n$0.00 - $6.67": {
+    "available": true,
+    "spots_left": 2
+  },
+  "Pinetree Badminton | Sun, Jan 4th, 2026 | 12:45 pm - 02:45 pm\nPinetree Community Centre - Pinetree Gymnasium 1\n$0.00 - $6.67": {
+    "available": false,
+    "spots_left": 0
+  },
+  "Pinetree Badminton | Sun, Jan 4th, 2026 | 03:00 pm - 05:00 pm\nPinetree Community Centre - Pinetree Gymnasium 1\n$0.00 - $6.67": {
+    "available": false,
+    "spots_left": 0
+  },
+  "Maillardville Badminton | Sun, Jan 4th, 2026 | 04:00 pm - 06:00 pm\nMaillardville Community Centre - Maillardville Gymnasium\n$0.00 - $6.67": {
+    "available": false,
+    "spots_left": 0
+  },
+  "Pinetree Badminton | Sun, Jan 4th, 2026 | 07:45 pm - 09:45 pm\nPinetree Community Centre - Pinetree Gymnasium 1\n$0.00 - $6.67": {
+    "available": true,
+    "spots_left": 11
+  },
+  "Summit Badminton | Mon, Jan 5th, 2026 | 07:45 pm - 09:45 pm\nSummit Community Centre - Summit Gymnasium\n$0.00 - $6.67": {
+    "available": false,
+    "spots_left": null
+  },
+  "Smiling Creek Badminton | Tue, Jan 6th, 2026 | 07:45 pm - 09:45 pm\nSmiling Creek Activity Centre - Smiling Creek Gymnasium\n$0.00 - $6.67": {
+    "available": false,
+    "spots_left": null
+  },
+  "Centennial Badminton | Tue, Jan 6th, 2026 | 08:30 pm - 10:30 pm\nCentennial Activity Centre - Centennial Activity Centre Blue Gymnasium\n$0.00 - $6.67": {
+    "available": false,
+    "spots_left": null
+  },
+  "Pinetree Badminton | Wed, Jan 7th, 2026 | 07:45 pm - 09:45 pm\nPinetree Community Centre - Pinetree Gymnasium 2\n$0.00 - $6.67": {
+    "available": false,
+    "spots_left": null
+  }
+}
